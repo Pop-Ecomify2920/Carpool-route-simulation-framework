@@ -1,6 +1,5 @@
 # CarpoolSim: A simulation framework to find carpool trips given Single Occupancy Trips
 
-One can refer to the [GitHub repository](https://github.com/thefriedbee/CarpoolSim) for source code and more information about this package.
 
 
 ## How to cite?
